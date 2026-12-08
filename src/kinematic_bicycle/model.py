@@ -1,7 +1,11 @@
 #model logic simulating as a base of mini-fsae project
 
 import numpy as np
-import check
+try:
+    from . import check
+except ImportError:
+    from src.kinematic_bicycle import check
+
 
 #given accelertion and steering angle what does a bicycle do 
 '''Define parameters for the kinematic bicycle model'''

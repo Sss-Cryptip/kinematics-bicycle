@@ -1,6 +1,6 @@
 Development log: 
 
-@ 
-1. Tasks
-2. Lessons
+@ 8/12/26
+1. Tasks : Fix few bugs + finish up results table
+2. Lessons : import modules from root inside script to prevent "module not found" error through pytest 
 3. Further dev 
